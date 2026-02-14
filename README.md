@@ -170,3 +170,6 @@ This project showcases practical implementation of IoT concepts using Arduino an
 📄 Documentation
 
 Detailed explanation is available in the project presentation PDF included in this repository.
+
+Video Link:
+https://youtu.be/3n41_ME45RY
